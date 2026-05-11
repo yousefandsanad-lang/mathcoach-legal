@@ -1,8 +1,6 @@
 # MathCoach Privacy Policy
 
-_Last updated: 2026-05-10. Version: 1.0-draft._
-
-> **This is a review-ready draft, not legal advice.** Before TestFlight or App Store submission, have a privacy lawyer review it — especially the COPPA, CCPA/CPRA, and Apple account-deletion sections. The accompanying file [APP_STORE_CHECKLIST.md](APP_STORE_CHECKLIST.md) lists code changes the policy depends on (unsubscribe link, in-app account deletion) that should ship alongside this policy.
+_Last updated: 2026-05-11. Version: 1.0._
 
 ---
 
